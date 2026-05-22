@@ -1,0 +1,19 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## Secrets — never commit these
+.env
+*.env
+
+## Docker temp
+Dockerfile.run
+
+## OS
+.DS_Store
+Thumbs.db
+
+.idea
