@@ -1,5 +1,7 @@
 # CodeAct — sandboxed Python with Hyperlight + Microsoft Agent Framework
 
+> ▶️ **Watch the video (PT-BR):** [CodeAct no Microsoft Agent Framework: 175 mil tokens contra 4,7 mil](https://www.youtube.com/watch?v=nCHFB3AGrq4&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
+
 Demo from an AzureBrasil.Cloud live session. Instead of exposing many small tools, the agent gets **one** capability: write Python and run it in a **Hyperlight micro-VM sandbox** (`execute_code`). This is the *CodeAct* pattern — the model solves quantitative questions with code instead of guessing.
 
 ## What it shows
